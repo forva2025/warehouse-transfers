@@ -1,0 +1,1 @@
+export const accent="#93431d",description="Reserve stock, scan shipments and reconcile the receiving ledger.",metrics=[{"name":"SKUs","path":"stock.balances"},{"name":"Transfers","path":"transfers.orders"},{"name":"Receipts","path":"receiving.receipts"}]
